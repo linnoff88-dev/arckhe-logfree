@@ -13,8 +13,8 @@
 ## Comandos seguros
 ```bash
 # Roda backup manualmente.
-sqlite3 /data/logfree/logfree.sqlite ".backup /tmp/manual.sqlite"
-age -e -i /etc/logfree/backup.pub /tmp/manual.sqlite > /data/backups/manual-$(date +%F).sqlite.age
+sqlite3 /data/arckhe-logfree/logfree.sqlite ".backup /tmp/manual.sqlite"
+age -e -i /etc/arckhe-logfree/backup.pub /tmp/manual.sqlite > /data/backups/manual-$(date +%F).sqlite.age
 ```
 
 ## Quando escalar

@@ -25,7 +25,7 @@ fly secrets unset BOT_SERVICE_TOKEN_PREV
 
 ## Backup encryption key (age)
 
-- Chave em `/etc/logfree/backup.key` (root only). Rotaçêo anual ou sob suspeita.
+- Chave em `/etc/arckhe-logfree/backup.key` (root only). Rotaçêo anual ou sob suspeita.
 - Snapshots novos usam chave nova; antigos mantidos até retençêo (14 dias) expirar.
 
 ## Cookie session secret (`COOKIE_SECRET`)

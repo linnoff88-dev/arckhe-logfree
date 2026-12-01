@@ -17,8 +17,8 @@
 
 ```bash
 # Diagnóstico:
-sqlite3 /data/logfree/logfree.sqlite "PRAGMA wal_checkpoint(TRUNCATE)"
-ls -lh /data/logfree/logfree.sqlite-wal
+sqlite3 /data/arckhe-logfree/logfree.sqlite "PRAGMA wal_checkpoint(TRUNCATE)"
+ls -lh /data/arckhe-logfree/logfree.sqlite-wal
 ```
 
 ## Cache OSRM
@@ -54,7 +54,7 @@ ls -lh /data/logfree/logfree.sqlite-wal
 
 ```bash
 # Uso por subdir
-du -sh /data/logfree/* /data/audit-archive/* /data/backups/* /data/fotos/*
+du -sh /data/arckhe-logfree/* /data/audit-archive/* /data/backups/* /data/fotos/*
 
 # Top 10 maiores
 find /data -type f -exec du -sh {} + | sort -rh | head -10

@@ -34,7 +34,7 @@ fly scale count 1
 # Nêo tem downgrade seguro. Restore do snapshot pré-deploy.
 fly scale count 0
 # Recupera snapshot pre-deploy-<git_sha> do storage de backup.
-age -d -i /etc/logfree/backup.key snapshot.sqlite.age > /data/logfree/logfree.sqlite
+age -d -i /etc/arckhe-logfree/backup.key snapshot.sqlite.age > /data/arckhe-logfree/logfree.sqlite
 # Promove código anterior.
 fly deploy --image-label <git_sha_anterior>
 fly scale count 1

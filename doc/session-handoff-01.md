@@ -4,8 +4,8 @@
 Usuário pediu `/claudex:plan` para revisar adversarialmente o plano do projeto LogFree (logística + economia de diesel). O loop rodou 3 rodadas (engenharia / segurança / ops), todos os achados aceitos, gerando `PLAN.md` consolidado. Em seguida o usuário pediu para "executar o plano e terminar" e depois "push" — entêo saímos do plano para implementaçêo completa do MVP em código contra `cidade_demo`. 11 commits feitos e empurrados para `origin/main`. Última mensagem foi salvar o guia de "como rodar" no README e fazer push (concluído).
 
 ## Applied / shipped
-- [confirmed] `PLAN.md` consolidado e endurecido por 3 rodadas claudex — `/home/nmaldaner/projetos/logfree/PLAN.md` (~50KB)
-- [confirmed] Registro do loop adversarial — `/home/nmaldaner/projetos/logfree/doc/claudex-plan-loop-01.md`
+- [confirmed] `PLAN.md` consolidado e endurecido por 3 rodadas claudex — `/home/nmaldaner/projetos/arckhe-logfree/PLAN.md` (~50KB)
+- [confirmed] Registro do loop adversarial — `/home/nmaldaner/projetos/arckhe-logfree/doc/claudex-plan-loop-01.md`
 - [confirmed] Scaffold Python 3.12: `pyproject.toml`, `.env.example`, `.gitignore` (com `data/` e `.claude/`)
 - [confirmed] DB: `app/db/models.py` (19 tabelas), `app/db/base.py` (WAL + synchronous=FULL), `app/db/seed.py` (cidade_demo idempotente, 15 postos, 6 combustíveis, 3 tipos veículo, 90 preços)
 - [confirmed] Migrations: `alembic.ini`, `alembic/env.py`, `alembic/versions/72dc738e6a61_initial_schema.py`, `alembic/versions/b86975f005bf_bbox_trigger_and_seed_combustiveis.py` (triggers de bbox + tombstone block + seed combustíveis)
@@ -27,13 +27,13 @@ Usuário pediu `/claudex:plan` para revisar adversarialmente o plano do projeto 
 - [?] OSRM público funciona em produçêo — `OSRM_BASE_URL` aponta para `https://router.project-osrm.org` (default), mas o cliente sempre tem fallback Haversine, entêo degradaçêo é graceful
 
 ## Key files for next session
-- `/home/nmaldaner/projetos/logfree/PLAN.md` — fonte de verdade para qualquer mudança de comportamento; ler ANTES de mexer em ranking/auth/LGPD/audit
-- `/home/nmaldaner/projetos/logfree/README.md` — guia atualizado de como rodar (8 passos)
-- `/home/nmaldaner/projetos/logfree/doc/claudex-plan-loop-01.md` — sumário das 3 rodadas adversariais
-- `/home/nmaldaner/projetos/logfree/doc/critica-externa-01.md` — crítica externa #01 + resposta do time interno (decisões de produto)
-- `/home/nmaldaner/projetos/logfree/runbook/README.md` — índice dos runbooks
-- Plan file: `/home/nmaldaner/projetos/logfree/PLAN.md` (é o plano principal; nêo há plano em `~/.claude/plans/`)
-- Memory files touched: nenhum (nêo escrevi em `~/.claude/projects/-home-nmaldaner-projetos-logfree/memory/` nesta sessêo)
+- `/home/nmaldaner/projetos/arckhe-logfree/PLAN.md` — fonte de verdade para qualquer mudança de comportamento; ler ANTES de mexer em ranking/auth/LGPD/audit
+- `/home/nmaldaner/projetos/arckhe-logfree/README.md` — guia atualizado de como rodar (8 passos)
+- `/home/nmaldaner/projetos/arckhe-logfree/doc/claudex-plan-loop-01.md` — sumário das 3 rodadas adversariais
+- `/home/nmaldaner/projetos/arckhe-logfree/doc/critica-externa-01.md` — crítica externa #01 + resposta do time interno (decisões de produto)
+- `/home/nmaldaner/projetos/arckhe-logfree/runbook/README.md` — índice dos runbooks
+- Plan file: `/home/nmaldaner/projetos/arckhe-logfree/PLAN.md` (é o plano principal; nêo há plano em `~/.claude/plans/`)
+- Memory files touched: nenhum (nêo escrevi em `~/.claude/projects/-home-nmaldaner-projetos-arckhe-logfree/memory/` nesta sessêo)
 
 ## Running state
 - Background processes: nenhum

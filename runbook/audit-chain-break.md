@@ -22,7 +22,7 @@
 1. `logfree audit-verify` — confirma quebra e mostra `primeiro_id_quebrado`.
 2. Compara linha problemática com cópia append-only externa (volume separado):
    ```bash
-   sqlite3 /data/logfree/logfree.sqlite "SELECT * FROM evento_audit WHERE id=$ID"
+   sqlite3 /data/arckhe-logfree/logfree.sqlite "SELECT * FROM evento_audit WHERE id=$ID"
    sqlite3 /audit-archive/last24h.sqlite "SELECT * FROM evento_audit WHERE id=$ID"
    ```
 3. Se hashes da cópia externa batem entre si → tampering no DB primário.

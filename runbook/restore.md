@@ -14,15 +14,15 @@
 
 2. **Recupera snapshot encriptado mais recente válido.**
    ```bash
-   age -d -i /etc/logfree/backup.key snapshot-YYYYMMDD.sqlite.age > /tmp/restore.sqlite
+   age -d -i /etc/arckhe-logfree/backup.key snapshot-YYYYMMDD.sqlite.age > /tmp/restore.sqlite
    sqlite3 /tmp/restore.sqlite "PRAGMA integrity_check;"
    # Esperado: 'ok'
    ```
 
 3. **Substitui DB de produçêo.**
    ```bash
-   mv /data/logfree/logfree.sqlite /data/logfree/logfree.sqlite.broken
-   cp /tmp/restore.sqlite /data/logfree/logfree.sqlite
+   mv /data/arckhe-logfree/logfree.sqlite /data/arckhe-logfree/logfree.sqlite.broken
+   cp /tmp/restore.sqlite /data/arckhe-logfree/logfree.sqlite
    ```
 
 4. **Sobe o app — owner_lease vai aceitar.**
