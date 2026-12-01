@@ -1,4 +1,4 @@
-[![arckhe-logfree — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-logfree/)
+[![arckhe-logfree — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-logfree/guia/index.html)
 
 # LogFree
 
