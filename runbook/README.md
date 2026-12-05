@@ -4,21 +4,21 @@ Cada runbook segue o template: **sintoma → o que verificar → comandos seguro
 
 | Arquivo | Sinal disparador | Severidade |
 |---|---|---|
-| [api-errors.md](api-errors.md) | `/melhor-posto` 5xx > 1% por 5 min | P1 |
-| [latency.md](latency.md) | `/melhor-posto` p95 > 800ms por 5 min | P2 |
+| [https://linnoff88-dev.github.io/arckhe-logfree/](https://linnoff88-dev.github.io/arckhe-logfree/) | `/melhor-posto` 5xx > 1% por 5 min | P1 |
+| [https://linnoff88-dev.github.io/arckhe-logfree/](https://linnoff88-dev.github.io/arckhe-logfree/) | `/melhor-posto` p95 > 800ms por 5 min | P2 |
 | [osrm.md](osrm.md) | `osrm.fallback` > 20% req em 5 min | P2 |
-| [price-staleness.md](price-staleness.md) | cobertura fresca < SLO por 6h | P2 |
-| [no-result.md](no-result.md) | `melhor_posto.no_result` > 20% por 30 min | P2 |
+| [https://linnoff88-dev.github.io/arckhe-logfree/](https://linnoff88-dev.github.io/arckhe-logfree/) | cobertura fresca < SLO por 6h | P2 |
+| [https://linnoff88-dev.github.io/arckhe-logfree/](https://linnoff88-dev.github.io/arckhe-logfree/) | `melhor_posto.no_result` > 20% por 30 min | P2 |
 | [backup.md](backup.md) | backup diário falhou | P1 |
 | [restore.md](restore.md) | restore-test semanal falhou ou restore manual | P1 |
 | [audit-chain-break.md](audit-chain-break.md) | `audit.chain_break` | P1 |
-| [audit-verifier.md](audit-verifier.md) | `audit.verifier_error` | P2 |
-| [db-lock.md](db-lock.md) | DB busy/lock retry > 50/min | P2 |
-| [owner-lease.md](owner-lease.md) | `owner_lease.lose` | P1 |
-| [authz-anomaly.md](authz-anomaly.md) | `authz.deny` em rota nunca-deve-falhar | P2 |
-| [disk.md](disk.md) | volume > 80% / > 90% | P2/P1 |
-| [wal-bloat.md](wal-bloat.md) | WAL > 200 MB | P2 |
+| [https://linnoff88-dev.github.io/arckhe-logfree/](https://linnoff88-dev.github.io/arckhe-logfree/) | `audit.verifier_error` | P2 |
+| [https://linnoff88-dev.github.io/arckhe-logfree/](https://linnoff88-dev.github.io/arckhe-logfree/) | DB busy/lock retry > 50/min | P2 |
+| [https://linnoff88-dev.github.io/arckhe-logfree/](https://linnoff88-dev.github.io/arckhe-logfree/) | `owner_lease.lose` | P1 |
+| [https://linnoff88-dev.github.io/arckhe-logfree/](https://linnoff88-dev.github.io/arckhe-logfree/) | `authz.deny` em rota nunca-deve-falhar | P2 |
+| [https://linnoff88-dev.github.io/arckhe-logfree/](https://linnoff88-dev.github.io/arckhe-logfree/) | volume > 80% / > 90% | P2/P1 |
+| [https://linnoff88-dev.github.io/arckhe-logfree/](https://linnoff88-dev.github.io/arckhe-logfree/) | WAL > 200 MB | P2 |
 | [secrets.md](secrets.md) | rotaçêo de segredos (planejada) | — |
 | [capacity.md](capacity.md) | quotas e cleanups | — |
 | [rollback.md](rollback.md) | reverter deploy após bug | P1 |
-| [anonymization.md](anonymization.md) | anonimizaçêo atrasada | P2 |
+| [https://linnoff88-dev.github.io/arckhe-logfree/](https://linnoff88-dev.github.io/arckhe-logfree/) | anonimizaçêo atrasada | P2 |
